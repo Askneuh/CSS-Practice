@@ -1,0 +1,113 @@
+.circle {
+  height: 500px;
+  width: 500px;
+  display: flex;
+  background-color:blue;
+  background: linear-gradient(90deg,
+    rgb(255,94,77),    /* rouge-orange */
+    rgb(255,149,128),  /* rose clair */
+    rgb(255,206,150),  /* orange doux */
+    rgb(153,169,255),  /* bleu clair */
+    rgb(123,81,188)    /* violet */
+  );
+  background-size: 200% 200%;
+  border-radius: 50%;
+  animation:  colorChange 20s linear infinite, glowPulse 2s ease-in-out infinite;
+  position: absolute;
+  bottom: 25%;
+  left: 25px;
+  box-shadow: 0px 0px 20px 10px rgb(255,206,150);
+}
+
+.circle2 {
+  height: 500px;
+  width: 500px;
+  display: flex;
+  background-color:blue;
+  background: linear-gradient(90deg,
+    rgb(255,94,77),    /* rouge-orange */
+    rgb(255,149,128),  /* rose clair */
+    rgb(255,206,150),  /* orange doux */
+    rgb(153,169,255),  /* bleu clair */
+    rgb(123,81,188)    /* violet */
+  );
+  background-size: 200% 200%;
+  border-radius: 50%;
+  animation:  colorChange2 20s linear infinite, glowPulse 2s ease-in-out infinite;
+  position: absolute;
+  bottom: 25%;
+  right: 25px;
+  box-shadow: 0px 0px 20px 10px rgb(255,206,150);
+}
+
+@keyframes colorChange {
+    0% {
+        transform: translateY(0);
+        background-position: 0% 50%;
+        transform: rotate(0deg);
+    }
+    10% {background-position: 10% 50%;}
+    20% {background-position: 20% 50%;}
+    30% {background-position: 30% 50%;}
+    40% {background-position: 40% 50%;}
+    50% {
+        transform: translateX(+1000px);
+        background-position: 50% 50%;
+    }
+    60% {background-position: 60% 50%;}
+    70% {background-position: 70% 50%;}
+    80% {background-position: 80% 50%;}
+    90% {background-position: 90% 50%;}
+    100% {
+        transform: translateY(0);
+        background-position: 100% 50%;
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes colorChange2 {
+    0% {
+        transform: translateY(0);
+        background-position: 100% 50%;
+        transform: rotate(360deg);
+    }
+    10% {background-position: 90% 50%;}
+    20% {background-position: 80% 50%;}
+    30% {background-position: 70% 50%;}
+    40% {background-position: 60% 50%;}
+    50% {
+        transform: translateX(-1000px);
+        background-position: 50% 50%;
+    }
+    60% {background-position: 40% 50%;}
+    70% {background-position: 30% 50%;}
+    80% {background-position: 20% 50%;}
+    90% {background-position: 10% 50%;}
+    100% {
+        transform: translateY(0);
+        background-position: 0% 50%;
+        transform: rotate(0deg);
+    }
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Page noire et centrage du cercle */
+body {
+  background-color: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+@keyframes glowPulse {
+  0%   { box-shadow: 0px 0px 20px 10px rgb(141, 55, 55); }
+  50%  { box-shadow: 0px 0px 40px 20px rgb(129, 24, 24); }
+  100% { box-shadow: 0px 0px 20px 10px rgb(139, 24, 24); }
+}
+
